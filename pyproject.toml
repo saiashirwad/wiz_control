@@ -1,0 +1,20 @@
+[project]
+name = "wiz-control"
+version = "0.1.0"
+description = "CLI tool to control Philips WiZ smart bulbs"
+requires-python = ">=3.10"
+dependencies = [
+    "pywizlight>=0.6.0",
+    "click>=8.0.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+wiz = "wiz_control.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wiz_control"]
